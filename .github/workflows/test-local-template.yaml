@@ -31,11 +31,11 @@ jobs:
     env:
       TEST_NAMESPACE: camunda-platform
     steps:
-      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           ref: "${{ inputs.camunda-helm-git-ref }}"
       - name: Install common software tooling
-        uses: camunda/infra-global-github-actions/common-tooling@main
+        uses: camunda/infra-global-github-actions/common-tooling@d54c4bb50dbcbf50e5ba177db504b8b97ce20a8d # main
         with:
           overwrite: "false"
           build-essential-enabled: "true"

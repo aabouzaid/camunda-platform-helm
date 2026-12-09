@@ -29,7 +29,7 @@ jobs:
           github-token: '${{ steps.generate-github-token.outputs.token }}'
 
       - name: Update Created At field
-        uses: github/update-project-action@855b6a7c34beb8568df7291e7c0e84650d66c934 # main
+        uses: github/update-project-action@d0031a4f8081c4bf4438d7ce2fa5cf1136610c7a # main
         id: update-created-at
         with:
           github_token: ${{ steps.generate-github-token.outputs.token }}
@@ -42,7 +42,7 @@ jobs:
       - name: Add issue to Quality Board
         # https://github.com/orgs/camunda/projects/187/views/15
         id: add-bug-to-quality-board
-        uses: camunda/infra-global-github-actions/add-bug-to-quality-board@main
+        uses: camunda/infra-global-github-actions/add-bug-to-quality-board@d54c4bb50dbcbf50e5ba177db504b8b97ce20a8d # main
         with:
           github-token: ${{ steps.generate-github-token.outputs.token }}
           project-number: "187"
