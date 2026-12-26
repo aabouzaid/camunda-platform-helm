@@ -50,13 +50,13 @@ runs:
 
     - name: Set up Teleport
       if: inputs.platform == 'eks'
-      uses: teleport-actions/setup@a820ebbf1bc1a496efca348ad21042d6e8df73a6 # v1
+      uses: teleport-actions/setup@b638ff596557cc3959eb6b5287d5e58e0c8ac6a6 # v1
       with:
         version: 17.2.2
 
     - name: Authenticate with Teleport
       if: inputs.platform == 'eks' && inputs.auth-data == ''
-      uses: teleport-actions/auth-k8s@171cc0ad4b6b7cebcb33c672defe3f6dc58967ba # v2
+      uses: teleport-actions/auth-k8s@0f46164469ae4fcd4d359d40e06bab17d4be17c9 # v2
       with:
         proxy: camunda.teleport.sh:443
         token: ${{ env.TELEPORT_TOKEN }}
